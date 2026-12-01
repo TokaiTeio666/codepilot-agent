@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 license = { text = "MIT" }
 dependencies = [
-    "deepagents==0.7.13",
+    "deepagents==0.7.42",
     "fastapi>=0.141.1",
     "uvicorn>=0.52.4",
     "httpx2>=2.12.0,<3.0.0",
@@ -16,7 +16,7 @@ dependencies = [
     "langchain>=1.3.16",
     "langgraph>=1.2.11",
     "markdownify>=1.2.3",
-    "markdown-it-py==4.2.0",
+    "markdown-it-py==4.3.0",
     "langchain-anthropic>=1.6.1",
     "langgraph-cli[inmem]>=0.4.31",
     "langsmith>=0.12.0",
@@ -28,23 +28,23 @@ dependencies = [
     "langchain-daytona>=0.0.8",
     "langchain-modal>=0.0.6",
     "langchain-runloop>=0.0.7",
-    "langchain-e2b==0.0.6",
+    "langchain-e2b==0.0.7",
     "exa-py>=2.18.1",
     "langchain-google-genai>=4.3.5",
     "langchain-mcp-adapters>=0.3.2",
     "websockets>=16.1.1",
     "slack-sdk>=3.44.1,<4.0.0",
     "aiohttp>=3.14.3,<4.0.0",
-    "alembic==1.20.0",
-    "sqlalchemy[asyncio]==2.0.52",
-    "asyncpg==0.31.0",
+    "alembic==1.20.1",
+    "sqlalchemy[asyncio]==2.1.9",
+    "asyncpg==0.32.0",
     "langgraph-checkpoint-sqlite>=3.1.1",
     "redis>=5.2",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "ty==0.0.78",
+    "ty==0.0.112",
     "pytest>=9.1.1",
     "pytest-asyncio>=1.4.0",
     "ruff>=0.16.4",
@@ -57,7 +57,7 @@ dev = [
 # `deepagents<0.7.0`, but 0.7.13 keeps the sandbox API backward compatible. Its e2b
 # dependency also caps wcmatch<11.0 while deepagents requires wcmatch>=11.0, so
 # override both transitive bounds until langchain-e2b publishes compatible metadata.
-override-dependencies = ["deepagents==0.7.13", "wcmatch>=11.0"]
+override-dependencies = ["deepagents==0.7.42", "wcmatch>=11.0"]
 # Each langgraph-api release pins its langgraph-runtime-inmem peer to a single
 # minor window expressed in `.dev0` bounds (`>=0.32.0.dev0,<0.33.0.dev0`), which
 # uv's default pre-release policy shies away from, so a plain resolve lands on the
